@@ -1,0 +1,10 @@
+name: hermes-toolkit
+version: 0.1.0
+description: Selected skills, workflow rules, and a parallel command runner for development and documents.
+distribution_owned:
+  - distribution.yaml
+  - SOUL.md
+  - skills
+  - tooling/workflow.py
+  - config.yaml
+  - mcp.json

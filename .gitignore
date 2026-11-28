@@ -1,0 +1,16 @@
+.env
+.env.*
+auth.json
+.npmrc
+mcp-tokens/
+vault/
+memories/
+sessions/
+logs/
+state.db*
+hermes_state.db*
+response_store.db*
+node_modules/
+__pycache__/
+.venv/
+output/

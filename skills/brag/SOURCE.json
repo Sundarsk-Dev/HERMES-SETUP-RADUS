@@ -1,0 +1,77 @@
+{
+  "canonical_name": "brag",
+  "source": "kammradt/brag-skill",
+  "ref": "fd9649c73af93b22ba7a5215008acbfdf13aca1e",
+  "upstream_skill_sha256": "f96ecc86fe125b653461eb6b5dc8ddbb27b57c02c495a64ebeeb8f6699037356",
+  "license": "MIT declared in preserved upstream README; no standalone upstream license file",
+  "runtime": "Connected official tools or user-supplied evidence; no automatic account/session scans",
+  "adaptation": "Codex paths/tools, explicit-only metadata, evidence/coverage and project authorization boundaries",
+  "validation": "13 packaged file hashes, provenance, identity and explicit-only metadata passed; installer rejected tampering, path traversal and overwrite. No live account workflow or report acceptance trial run.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "c647e55d3d45b813a7f40325269d9f1bca71e6f240b5fdaa4ccbe84b2d02ce3c",
+      "bytes": 41
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "ea8da70352490ba5c309d973cce88193cb0b4d3185dfb26a420294e67914d35d",
+      "bytes": 307
+    },
+    {
+      "path": "config.json.example",
+      "sha256": "fbf391547e4727c21e32c38c8357c43217c4d0dfd9499ec913411e4c1596f144",
+      "bytes": 573
+    },
+    {
+      "path": "install.sh",
+      "sha256": "7053ad54dd659f22a8ede7575f0196bb664cce20047432b0f165a7d1640a53cb",
+      "bytes": 2174
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "b66a32f30ee54025342942d1881c995abe5ebe8d16731cb7b2a6af4aa0cff251",
+      "bytes": 435
+    },
+    {
+      "path": "README.md",
+      "sha256": "696dbd6f4a45a23bc23c8a87d837a94e4949d1f99543f2e0eb3357abe95be9fb",
+      "bytes": 5524
+    },
+    {
+      "path": "reference/clustering.md",
+      "sha256": "c8cd71e814ade70eb3ca45f1a3aed9e7e8f8a5ed79825b60c5ce80cd1998f2f1",
+      "bytes": 2154
+    },
+    {
+      "path": "reference/data-sources.md",
+      "sha256": "29181cf666da22773ad2949160db6d7f74cb28577d3bac13045bc49fc17714aa",
+      "bytes": 1292
+    },
+    {
+      "path": "reference/date-parsing.md",
+      "sha256": "2dbdba56f71b87aac210afa8fc4f6bdd8c056e67fcb78607e78503e3d9c9930c",
+      "bytes": 750
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "7cb28b0dce32a258d0f1663e0f6125039f45479ffcd5aa69522c6d357f9e6199",
+      "bytes": 2789
+    },
+    {
+      "path": "templates/announce.md",
+      "sha256": "06643c1475a801cdef51d989633d548517ff787b0c54f22fd0c5480b2f185529",
+      "bytes": 433
+    },
+    {
+      "path": "templates/log.md",
+      "sha256": "3c0364d7311166edbf8a5bf70bef1c04f58b0b261d78f586c43597b6128db9c9",
+      "bytes": 301
+    },
+    {
+      "path": "templates/narrative.md",
+      "sha256": "61f9b62d0d52840108f81fdfc36908ad58e74c6b530d33a515b4f367bfb67a81",
+      "bytes": 526
+    }
+  ]
+}

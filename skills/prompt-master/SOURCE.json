@@ -1,0 +1,44 @@
+{
+  "repo": "nidhinjs/prompt-master",
+  "ref": "49b3a72469b1e7287d66387004ccfcca90e5968a",
+  "skill_path": ".",
+  "upstream_skill_sha256": "36e68cdcd62c38b2f99c2538c83fefb8c8837ea9b7eed75297fe76e45c452e75",
+  "license": "MIT",
+  "local_changes": [
+    "Codex invocation metadata; upstream SKILL.md preserved",
+    "Repository license/notice included"
+  ],
+  "engine": null,
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "1df64054e05eec6805efadfbe6caa60793a991694d8c90e5edba1e67fa17bcd0",
+      "bytes": 267
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "29e8ba0b54274eaa92b7cb074fe1765ba7b83993e0d2605e5308c6972a47daa7",
+      "bytes": 1077
+    },
+    {
+      "path": "README.md",
+      "sha256": "3a43506bd5d3c19e39fd16cdacfc8b199107291801867099dbf330c5da5a38e7",
+      "bytes": 22550
+    },
+    {
+      "path": "references/patterns.md",
+      "sha256": "95e7b16c32cdf7a5971a952cd40841875dea97fa7c96154e42f1afd2cf468d91",
+      "bytes": 6233
+    },
+    {
+      "path": "references/templates.md",
+      "sha256": "164f151958cc8aa64954a1d35c1b57f99a58f2c57be9742a86defb9f171fabed",
+      "bytes": 18434
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "36e68cdcd62c38b2f99c2538c83fefb8c8837ea9b7eed75297fe76e45c452e75",
+      "bytes": 33508
+    }
+  ]
+}
